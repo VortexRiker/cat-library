@@ -18,7 +18,6 @@
             <col class="col-author">
             <col class="col-pages">
             <col class="col-read">
-            <col class="col-control">
         </colgroup>
         <thead>
             <tr>
@@ -48,7 +47,7 @@
                 </li>
                 <li>
                     <label for="book-read">FINISHED READING?</label>
-                    <input class="form-input" type="checkbox" name="book-read" id="book-read">
+                    <input class="form-checkbox" type="checkbox" name="book-read" id="book-read">
                 </li>
                 <div class="form-controls">
                     <button id="form=controls-submit" type="submit">Add</button>
@@ -58,6 +57,6 @@
             </ul>
         </form>
     </dialog>
-    <button type="button" commandfor="add-book-dialog" command="show-modal">Add Book</button>
+    <button type="button" class="show-dialog-button" commandfor="add-book-dialog" command="show-modal">Add Book</button>
 </body>
 </html>
