@@ -55,6 +55,15 @@ ul
     list-style: none;
 }
 
+button:hover
+{
+    filter: brightness(1.1);
+}
+button:active
+{
+    filter: brightness(0.9);
+}
+
 body
 {
     min-height: 100vh;
@@ -168,20 +177,6 @@ tbody > tr:hover > :last-child
     color: var(--color-font-alt-primary);
     background-color: var(--color-alt-primary);
 }
-.remove-button:hover
-{
-    font-weight: bold;
-    border: 5px solid var(--color-font-alt-secondary);
-    color: var(--color-font-alt-secondary);
-    background-color: var(--color-alt-secondary);
-}
-.remove-button:active
-{
-    font-weight: 400;
-    border: 5px solid var(--color-font-alt-active);
-    color: var(--color-font-alt-active);
-    background-color: var(--color-alt-active);
-}
 
 caption
 {
@@ -281,12 +276,4 @@ caption
     border-radius: 15px;
     font-size: 0.9rem;
     font-weight: bold;
-}
-.form-controls button:hover
-{
-    filter: brightness(1.1);
-}
-.form-controls button:active
-{
-    filter: brightness(0.9);
 }
