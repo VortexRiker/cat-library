@@ -9,27 +9,27 @@
     <script type="module" src="./scripts/main.js"></script>
 </head>
 <body>
-    <table>
-        <caption>
-            Books in Your Library
-        </caption>
-        <colgroup>
-            <col class="col-title">
-            <col class="col-author">
-            <col class="col-pages">
-            <col class="col-read">
-        </colgroup>
-        <thead>
-            <tr>
-                <th scope="col">Title</th>
-                <th scope="col">Author</th>
-                <th scope="col">Pages</th>
-                <th scope="col">Finished reading</th>
-            </tr>
-        </thead>
-        <tbody class="table-body-area">
-        </tbody>
-    </table>
+    <main>
+        <button type="button" class="show-dialog-button" commandfor="add-book-dialog" command="show-modal">Add Book</button>
+        <table>
+            <colgroup>
+                <col class="col-title">
+                <col class="col-author">
+                <col class="col-pages">
+                <col class="col-read">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th scope="col">Title</th>
+                    <th scope="col">Author</th>
+                    <th scope="col">Pages</th>
+                    <th scope="col">Finished reading</th>
+                </tr>
+            </thead>
+            <tbody class="table-body-area">
+            </tbody>
+        </table>
+    </main>
     <dialog id="add-book-dialog" closedby="any">
         <form id="add-book-form" method="dialog">
             <ul>
@@ -57,6 +57,5 @@
             </ul>
         </form>
     </dialog>
-    <button type="button" class="show-dialog-button" commandfor="add-book-dialog" command="show-modal">Add Book</button>
 </body>
 </html>

@@ -74,9 +74,16 @@ body
     background-color: var(--color-bg-body);
 }
 
+main
+{
+    display:flex;
+    flex-direction:column;
+    gap: 30px;
+}
+
 table
 {
-    width: 90%;
+    width: 1600px;
     table-layout: fixed;
     border-collapse: collapse;
 }
@@ -276,4 +283,15 @@ caption
     border-radius: 15px;
     font-size: 0.9rem;
     font-weight: bold;
+}
+
+.show-dialog-button
+{
+    height: 5rem;
+    font-size: 1.25rem;
+    font-weight: bold;
+    background-color: var(--color-content-primary);
+    color: var(--color-font-primary);
+    border: 3px solid var(--color-font-primary);
+    border-radius: 20px;
 }
