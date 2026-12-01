@@ -68,17 +68,11 @@ body
 {
     min-height: 100vh;
     display: flex;
+    gap: 25px;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     background-color: var(--color-bg-body);
-}
-
-main
-{
-    display:flex;
-    flex-direction:column;
-    gap: 30px;
 }
 
 table
@@ -86,6 +80,11 @@ table
     width: 1600px;
     table-layout: fixed;
     border-collapse: collapse;
+}
+
+table:not(:has(tbody > tr))
+{
+    display: none;
 }
 
 th
@@ -287,6 +286,7 @@ caption
 
 .show-dialog-button
 {
+    width: 800px;
     height: 5rem;
     font-size: 1.25rem;
     font-weight: bold;
