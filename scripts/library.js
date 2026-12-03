@@ -29,6 +29,10 @@ Library.prototype.get = function(id)
 
     return book;
 }
+Library.prototype.clear = function()
+{
+    this.books = [];
+}
 
 
 function getLibraryIndex(library, id)

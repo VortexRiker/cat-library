@@ -112,6 +112,10 @@ function processTableEvent(event)
     {
         processReadEvent(target);
     }
+    else if(target.closest(".clear-all-button"))
+    {
+        processClearAllEvent();
+    }
 }
 
 function processRemoveEvent(target)
@@ -121,6 +125,14 @@ function processRemoveEvent(target)
 
     library.remove(id);
     row.remove();
+}
+
+function processClearAllEvent()
+{
+    const tableBody = document.querySelector("tbody");
+
+    library.clear();
+    tableBody.replaceChildren();
 }
 
 function processReadEvent(target)

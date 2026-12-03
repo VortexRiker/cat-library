@@ -10,14 +10,14 @@
     --color-content-primary: rgb(48, 97, 94);
     --color-content-secondary: rgb(110, 182, 158);
     --color-alt-primary: rgb(114, 75, 66);
-    --color-alt-secondary: rgb(136, 66, 66);
+    --color-alt-secondary: rgb(117, 59, 59);
     --color-alt-active: rgb(117, 74, 74);
 
     --color-font-primary: rgb(123, 230, 197);
     --color-font-secondary: rgba(133, 185, 168, 0.541);
 
     --color-font-alt-primary: rgba(255, 65, 65, 0.397);
-    --color-font-alt-secondary: rgb(253, 53, 53);
+    --color-font-alt-secondary: rgb(216, 91, 91);
     --color-font-alt-active: rgba(95, 26, 26, 0.541);
 
     box-sizing: border-box;
@@ -55,11 +55,13 @@ ul
     list-style: none;
 }
 
-button:hover
+button:hover,
+thead > tr > :last-child:hover
 {
     filter: brightness(1.1);
 }
-button:active
+button:active,
+thead > tr > :last-child:active
 {
     filter: brightness(0.9);
 }
@@ -80,7 +82,7 @@ table
     width: 100%;
     min-width: 900px;
     max-width: 1600px;
-    max-height: 100%;
+    height: 10%;
     overflow-y: auto;
     display: block;
     border-spacing: 0;
@@ -106,7 +108,6 @@ th
 
 td, th
 {
-    
     padding: 15px 10px;
     vertical-align: top;
 }
@@ -164,6 +165,13 @@ tbody > tr:hover > :not(:last-child)
 tbody > tr:hover > :last-child 
 {
     visibility: visible;
+}
+
+thead > tr > :last-child
+{
+    background-color: var(--color-alt-secondary);
+    color: var(--color-font-alt-secondary);
+    border-color: var(--color-font-alt-secondary);
 }
 
 .read-checkbox
