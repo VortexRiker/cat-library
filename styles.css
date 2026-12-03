@@ -66,7 +66,7 @@ button:active
 
 body
 {
-    min-height: 100vh;
+    max-height: 100vh;
     display: flex;
     gap: 25px;
     flex-direction: column;
@@ -77,9 +77,13 @@ body
 
 table
 {
-    width: 1600px;
-    table-layout: fixed;
-    border-collapse: collapse;
+    width: 100%;
+    min-width: 900px;
+    max-width: 1600px;
+    max-height: 100%;
+    overflow-y: auto;
+    display: block;
+    border-spacing: 0;
 }
 
 table:not(:has(tbody > tr))
@@ -89,6 +93,9 @@ table:not(:has(tbody > tr))
 
 th
 {
+    position: sticky;
+    top: 0;
+    z-index: 1;
     font-size: 1.2rem;
     font-weight: bold;
     border: 6px solid var(--color-font-primary);
