@@ -84,6 +84,7 @@ table
     overflow-y: auto;
     display: block;
     border-spacing: 0;
+    scrollbar-width: none;
 }
 
 table:not(:has(tbody > tr))
