@@ -4,11 +4,74 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cat Library</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="icons.css">
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/icons.css">
+    <link rel="stylesheet" href="./styles/logo.css">
     <script type="module" src="./scripts/main.js"></script>
 </head>
 <body>
+    <header>
+        <h1>CAT</h1>
+        <svg class="cat" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+            <g class="logo-face" color="#e0b887">
+                <polygon points=
+                "
+                    25,95
+                    75,95
+                    95,75
+                    95,40
+                    70,25
+                    30,25
+                    5,40
+                    5,75
+                "
+                fill="currentColor" stroke="currentColor" stroke-width="3"/>
+                <polygon points=
+                "
+                    95,33
+                    75,21
+                    95,5
+                "
+                fill="none" stroke="currentColor" stroke-width="4"/>
+                <polygon points=
+                "
+                    5,33
+                    25,21
+                    5,5
+                "
+                fill="none" stroke="currentColor" stroke-width="4"/>
+            </g>
+            <g class="logo-eye" color="#f5f5dc">
+                <rect class="eye right" x="22" y="42" fill="currentColor" stroke="var(--color-additional)" stroke-width="1" width="20" height="10" rx="3" />
+                <rect class="eye left" x="58" y="42" fill="currentColor" stroke="var(--color-additional)" stroke-width="1" width="20" height="10" rx="3" />     
+            </g>
+            <g class="logo-iris" color="#e47c56">
+                <rect class="iris right" x="30" y="43" fill="currentColor" stroke="var(--color-additional)" stroke-width="1" width="4" height="8" rx="2" />
+                <rect class="iris left" x="66" y="43" fill="currentColor" stroke="var(--color-additional)" stroke-width="1" width="4" height="8" rx="2" />     
+            </g>
+            <polygon points=
+            "
+                50,65
+                45,58
+                55,58
+            " fill="var(--color-additional)"/>
+            <path d=
+            "
+                M50 67
+                V77
+                L40 80
+                M50 77
+                L60 80
+            " fill="none" stroke="var(--color-additional)" stroke-width="2"/>
+            <line x1="40" y1="66" x2="15" y2="63" stroke="var(--color-additional)" stroke-width="1"/>
+            <line x1="40" y1="70" x2="13" y2="70" stroke="var(--color-additional)" stroke-width="1"/>
+            <line x1="40" y1="74" x2="15" y2="77" stroke="var(--color-additional)" stroke-width="1"/>
+            <line x1="60" y1="66" x2="85" y2="63" stroke="var(--color-additional)" stroke-width="1"/>
+            <line x1="60" y1="70" x2="87" y2="70" stroke="var(--color-additional)" stroke-width="1"/>
+            <line x1="60" y1="74" x2="85" y2="77" stroke="var(--color-additional)" stroke-width="1"/>
+        </svg>
+        <h1>LIBRARY</h1>
+    </header>
     <button type="button" class="show-dialog-button" commandfor="add-book-dialog" command="show-modal">Add Book</button>
     <table>
         <colgroup>

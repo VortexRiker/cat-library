@@ -1,0 +1,22 @@
+:root
+{
+    --color-logo-face: rgb(110, 182, 158);
+    --color-logo-eye: rgb(166, 241, 216);
+    --color-logo-iris: rgb(48, 97, 94);
+    --color-additional: rgb(48, 97, 94)
+}
+
+.logo-face
+{
+    color: var(--color-logo-face);
+}
+
+.logo-eye
+{
+    color: var(--color-logo-eye);
+}
+
+.logo-iris
+{
+    color: var(--color-logo-iris);
+}
