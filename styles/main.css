@@ -218,7 +218,7 @@ thead > tr > :last-child
 }
 .read-checkbox:checked
 {
-    background-image: url("./media/icons/checkmark.svg");
+    background-image: url("../media/icons/checkmark.svg");
 }
 
 .remove-button
@@ -312,7 +312,7 @@ caption
 }
 .form-checkbox:checked
 {
-    background-image: url("./media/icons/checkmark.svg");
+    background-image: url("../media/icons/checkmark.svg");
 }
 
 .form-controls
