@@ -136,7 +136,7 @@ function followMouse(event)
    moveRightEye(event);
 }
 
-function initializeCatLogo()
+export function initializeCatLogo()
 {
     document.addEventListener("mousemove", followMouse);
 }

@@ -11,8 +11,7 @@
 </head>
 <body>
     <header>
-        <h1>CAT</h1>
-        <svg class="cat" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+        <svg class="logo-cat" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
             <g class="logo-face" color="#e0b887">
                 <polygon points=
                 "
@@ -70,28 +69,32 @@
             <line x1="60" y1="70" x2="87" y2="70" stroke="var(--color-additional)" stroke-width="1"/>
             <line x1="60" y1="74" x2="85" y2="77" stroke="var(--color-additional)" stroke-width="1"/>
         </svg>
-        <h1>LIBRARY</h1>
+        <h1>CAT-LIBRARY</h1>
     </header>
-    <button type="button" class="show-dialog-button" commandfor="add-book-dialog" command="show-modal">Add Book</button>
-    <table>
-        <colgroup>
-            <col class="col-title">
-            <col class="col-author">
-            <col class="col-pages">
-            <col class="col-read">
-        </colgroup>
-        <thead>
-            <tr>
-                <th scope="col">Title</th>
-                <th scope="col">Author</th>
-                <th scope="col">Pages</th>
-                <th scope="col">Finished reading</th>
-                <th class="clear-all-button">Clear All</th>
-            </tr>
-        </thead>
-        <tbody class="table-body-area">
-        </tbody>
-    </table>
+    <main>
+        <button type="button" class="show-dialog-button" commandfor="add-book-dialog" command="show-modal">Add Book</button>
+        <table>
+            <colgroup>
+                <col class="col-title">
+                <col class="col-author">
+                <col class="col-pages">
+                <col class="col-read">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th scope="col">Title</th>
+                    <th scope="col">Author</th>
+                    <th scope="col">Pages</th>
+                    <th scope="col">Finished reading</th>
+                    <th class="clear-all-button">Clear All</th>
+                </tr>
+            </thead>
+            <tbody class="table-body-area">
+            </tbody>
+        </table>
+    </main>
+    <footer>
+    </footer>
     <dialog id="add-book-dialog" closedby="any">
         <form id="add-book-form" method="dialog">
             <ul>
