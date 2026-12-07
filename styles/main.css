@@ -18,7 +18,9 @@
 
     --color-font-alt-primary: rgba(255, 65, 65, 0.397);
     --color-font-alt-secondary: rgb(216, 91, 91);
-    --color-font-alt-active: rgba(95, 26, 26, 0.541);
+    --color-font-alt-active: rgba(95, 26, 26, 0.541);   
+
+    --color-highlight: rgb(94, 255, 204);
 
     box-sizing: border-box;
     font-family: sans-serif;
@@ -45,14 +47,15 @@ input
 {
     appearance: none;
 }
-input:focus
-{
-    outline: none;
-}
 
 ul
 {
     list-style: none;
+}
+
+button
+{
+    user-select: none;
 }
 
 button:hover,
@@ -68,7 +71,13 @@ thead > tr > :last-child:active
 
 :focus
 {
-    outline: 3px solid var(--color-font-primary);
+    outline: 2px solid var(--color-highlight);
+}
+
+::selection
+{
+    background-color: var(--color-highlight);
+    color: var(--color-bg-body);
 }
 
 body
@@ -261,6 +270,10 @@ caption
     border-radius: 15px;
     color: var(--color-bg-body); 
 }
+#add-book-dialog:open:focus
+{
+    outline: none;
+}
 #add-book-dialog::backdrop
 {
     background: radial-gradient(circle, var(--color-content-secondary) 0%, var(--color-bg-body) 50%);
@@ -282,6 +295,7 @@ caption
 {
     font-size: 1.1rem;
     font-weight: bold;
+    user-select: none;
 }
 #add-book-dialog form label:has(+ input:user-invalid)
 {
