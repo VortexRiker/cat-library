@@ -71,6 +71,7 @@ function createCheckbox(property, book)
 
     checkbox.type = "checkbox";
     checkbox.checked = property;
+    checkbox.classList.add("input-checkbox");
     checkbox.classList.add("read-checkbox");
 
     return checkbox;

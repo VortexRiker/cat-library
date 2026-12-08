@@ -297,6 +297,10 @@ caption
     font-weight: bold;
     user-select: none;
 }
+#add-book-dialog form label:has(+ input:focus)
+{
+    color: var(--color-highlight);
+}
 #add-book-dialog form label:has(+ input:user-invalid)
 {
     color: var(--color-alt-secondary);
@@ -318,6 +322,14 @@ caption
     background-color: var(--color-alt-primary);
     color: var(--color-font-alt-secondary);
     border-color: var(--color-font-alt-secondary);
+    outline-color: var(--color-font-alt-secondary);
+}
+.form-input:user-invalid::selection
+{
+    background-color: var(--color-alt-primary);
+    color: var(--color-font-alt-secondary);
+    border-color: var(--color-font-alt-secondary);
+    outline-color: var(--color-font-alt-secondary);
 }
 
 .form-checkbox
