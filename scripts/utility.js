@@ -13,7 +13,6 @@ function processCheckBoxFocusDrop(event)
     }
 }
 
-
 export function initializeUtility()
 {
     addCheckBoxFocusListener();

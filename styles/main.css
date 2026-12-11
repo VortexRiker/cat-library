@@ -299,7 +299,7 @@ caption
     font-weight: bold;
     user-select: none;
 }
-#add-book-dialog form label:has(+ input:focus)
+#add-book-dialog form label:has(+ input:focus-visible)
 {
     color: var(--color-highlight);
 }
