@@ -57,37 +57,8 @@ function processPagesValidation(target)
     processPatternValidation(target, "This field only accepts digits");
 }
 
-function addInputReportValidationListener()
-{
-    const inputs = document.querySelectorAll(".form-input");
-    inputs.forEach(input => input.addEventListener("focus", reportInputValidity));
-}
-
-function reportInputValidity(event)
-{
-    const target = event.target;
-    if(target.matches(":user-invalid"))
-    {
-        target.reportValidity();
-    }
-}
-
-// CURRENTLY DISABLED. SHOULD DISABLE DEFAULT FORM VALIDATION HINTS ON HOVER
-// function addInputHoverListener()
-// {
-//     const inputs = document.querySelectorAll(".form-input");
-//     inputs.forEach(input => input.addEventListener("mouseenter", removeInputHoverDefault));
-// }
-
-// function removeInputHoverDefault(event)
-// {
-//     event.preventDefault();
-// }
-
 export function initializeUtility()
 {
     addCheckBoxFocusListener();
     addInputPatternValidationListener();
-    addInputReportValidationListener();
-    // addInputHoverListener();
 }
