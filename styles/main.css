@@ -251,6 +251,7 @@ thead > tr > :last-child
     background-color: var(--color-alt-secondary);
     color: var(--color-font-alt-secondary);
     border-color: var(--color-font-alt-secondary);
+    user-select: none;
 }
 
 .read-checkbox
