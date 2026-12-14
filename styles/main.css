@@ -1,10 +1,36 @@
+@font-face 
+{
+    font-family: "Bungee Inline";
+    src: url(".././media/fonts/BungeeInline.woff2") format("woff2");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face
+{
+    font-family: "Play";
+    src: url(".././media/fonts/Play.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face 
+{
+    font-family: "Quantico";
+    src: url(".././media/fonts/Quantico.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
 :root
 {
-    /* --font-logo: "Bungee Inline";
     --font-headings: "Bungee Inline";
-    --font-navigation: "Bungee Inline";
     --font-primary: "Quantico";
-    --font-secondary: "Play";*/
+    --font-secondary: "Play";
     
     --color-bg-body: rgb(71, 104, 93);
     --color-content-primary: rgb(48, 97, 94);
@@ -23,7 +49,7 @@
     --color-highlight: rgb(94, 255, 204);
 
     box-sizing: border-box;
-    font-family: sans-serif;
+    font-family: var(--font-primary);
     font-size: 24px;
     color: var(--color-font-primary);
     line-height: 1.5;
@@ -46,6 +72,7 @@ img
 input
 {
     appearance: none;
+    font-family: var(--font-primary);
 }
 
 ul
@@ -56,6 +83,7 @@ ul
 button
 {
     user-select: none;
+    font-family: var(--font-secondary);
 }
 
 button:hover,
@@ -69,7 +97,7 @@ thead > tr > :last-child:active
     filter: brightness(0.9);
 }
 
-:focus
+:focus-visible
 {
     outline: 2px solid var(--color-highlight);
 }
@@ -104,6 +132,8 @@ header
     border-bottom: 3px solid var(--color-font-primary);
     gap: 25px;
     padding: 5px 25px;
+    font-family: var(--font-primary);
+    font-size: 1rem;
 }
 header svg
 {
@@ -152,6 +182,7 @@ th
     border: 6px solid var(--color-font-primary);
     background-color: var(--color-content-primary);
     color: var(--color-font-primary);
+    font-family: var(--font-headings);
 }
 
 td, th
@@ -297,6 +328,7 @@ caption
 {
     font-size: 1.1rem;
     font-weight: bold;
+    font-family: var(--font-secondary);
     user-select: none;
 }
 #add-book-dialog form label:has(+ input:focus-visible)
@@ -373,7 +405,7 @@ caption
     width: 40%;
     align-self: center;
     height: 20%;
-    font-size: 1.25rem;
+    font-size: 1.5rem;
     font-weight: bold;
     background-color: var(--color-content-primary);
     color: var(--color-font-primary);
