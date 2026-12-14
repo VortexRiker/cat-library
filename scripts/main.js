@@ -10,14 +10,7 @@ initializeCatLogo();
 initializeValidation();
 initializeUtility();
 
-addBook("How to scratch balls", "Boris Golden", 666, true);
-addBook("How to be fast", "Fefus", 67, true);
-addBook("How to groom your fur", "Lady Gray", 2002, true);
-addBook("How to eat poop", "Roof", 1, false);
-addBook("How to eat poop", "Roof", 1, false);
-addBook("How to eat poop", "Roof", 1, false);
-addBook("How to eat poop", "Roof", 1, false);
-addBook("How to eat poop", "Roof", 1, false);
-addBook("How to eat poop", "Roof", 1, false);
-addBook("How to eat poop", "Roof", 1, false);
-addBook("How to eat poop", "Roof", 1, false);
+addBook("Role of the Golden Spheres in Mayan rituals", "Boris Golden", 666, true);
+addBook("Fast and furry. Or how to be everywhere at once", "Fefus", 67, false);
+addBook("Outdoor blending techniques for efficient hunting", "Lady Gray", 721, true);
+addBook("5 nouvelles recettes de pain à base de bouse de vache", "Madame Fumier", 11, false)
