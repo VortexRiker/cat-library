@@ -270,12 +270,13 @@ thead > tr > :last-child
 {
     display: inline-flex;
     justify-content: center;
-    align-items:center;
+    align-items: center;
     width: 2.5rem;
     height: 2.5rem;
     border: 5px solid var(--color-font-alt-primary);
     border-radius: 50%;
-    font-size: 2rem;
+    font-size: 1.5rem;
+    font-weight: bold;
     color: var(--color-font-alt-primary);
     background-color: var(--color-alt-primary);
 }
