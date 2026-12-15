@@ -275,7 +275,7 @@ thead > tr > :last-child
     height: 2.5rem;
     border: 5px solid var(--color-font-alt-primary);
     border-radius: 50%;
-    font-size: 1.5rem;
+    font-size: 1.25rem;
     font-weight: bold;
     color: var(--color-font-alt-primary);
     background-color: var(--color-alt-primary);
